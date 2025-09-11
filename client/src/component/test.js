@@ -3,6 +3,12 @@ let y = 2;
 let z = x + y;
 console.log(z);
 
+
+// Branch B adds new code
+let p = 100;
+let q = 200;
+console.log(p + q);
+
 function add(a, b) {
   return a + b;
 }
@@ -14,3 +20,4 @@ let a = 20;
 let b = 30;
 let c = a * b;
 console.log(c);
+

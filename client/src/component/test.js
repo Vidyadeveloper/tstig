@@ -9,3 +9,8 @@ function add(a, b) {
 
 let result = add(5, 10);
 console.log(result);
+// New lines in branch A
+let a = 20;
+let b = 30;
+let c = a * b;
+console.log(c);

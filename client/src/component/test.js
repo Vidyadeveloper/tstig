@@ -3,9 +3,7 @@ let y = 2;
 let z = x + y;
 console.log(z);
 
-function add(a, b) {
-  return a + b;
-}
-
-let result = add(5, 10);
-console.log(result);
+// Branch B adds new code
+let p = 100;
+let q = 200;
+console.log(p + q);
